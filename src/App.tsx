@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { Header } from './components/Header';
 import { Navbar } from './components/Navbar';
 import { QuranReader } from './components/Quran/QuranReader';
@@ -87,6 +88,9 @@ export default function App() {
         onClose={() => setIsSearchOpen(false)}
         onSelectResult={handleNavigateToTab}
       />
+
+      {/* Vercel Web Analytics */}
+      <Analytics />
 
     </div>
   );
