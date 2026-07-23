@@ -1,0 +1,6 @@
+{
+  "name": "الإسلام - تطبيق إسلامي شامل",
+  "description": "موقع وتطبيق إسلامي شامل للقرآن الكريم مع التفسير والصوتيات، أذكار الصباح والمساء، السبحة الإلكترونية، مواقيت الصلاة والقبلة، الأحاديث، تحفيظ القرآن ومعلومات الدين والكبائر.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

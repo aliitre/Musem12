@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .font-quran {
+    font-family: 'Amiri Quran', 'Amiri', serif;
+  }
+  .font-tajawal {
+    font-family: 'Tajawal', 'Cairo', sans-serif;
+  }
+  .font-amiri {
+    font-family: 'Amiri', serif;
+  }
+}
+
+:root {
+  font-family: 'Tajawal', 'Cairo', system-ui, -apple-system, sans-serif;
+  color-scheme: dark;
+}
+
+/* Custom smooth scrollbar in Gold & Deep Dark */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(197, 160, 89, 0.35);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(197, 160, 89, 0.7);
+}
+
+/* Sophisticated Dark Islamic Pattern */
+.islamic-bg-pattern {
+  background-color: #050505;
+  background-image: radial-gradient(rgba(197, 160, 89, 0.08) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Gold Gradient Typography */
+.gold-gradient-text {
+  background: linear-gradient(135deg, #fff3d1 0%, #c5a059 50%, #d4af37 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.emerald-gradient-text {
+  background: linear-gradient(135deg, #fef08a 0%, #c5a059 50%, #eab308 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Gold glow utilities */
+.gold-glow {
+  box-shadow: 0 0 20px rgba(197, 160, 89, 0.15);
+}
+
+.gold-glow-lg {
+  box-shadow: 0 0 35px rgba(197, 160, 89, 0.25);
+}
+
+
